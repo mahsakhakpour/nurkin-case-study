@@ -1,80 +1,31 @@
-\# Health-Wellness — Product Design Case Study
+# NurKin: UX Case Study
 
+NurKin is a care-coordination app concept for families of children with special needs. It brings a child's care information into one place and lets the parent decide exactly what each person in the child's care can see.
 
+📄 **[Read the full case study (PDF)](NurKin-UX-Case-Study.pdf)**
+🔗 **Interactive prototype:** https://nurkin.mahsa.website
+🌐 **Portfolio:** https://mahsa.website
 
-This repository contains the complete product design case study for Health-Wellness, a family health record platform for children with special needs.
+## My role
+Founder, product designer and front-end developer, end to end.
 
+## What's inside
+- Stakeholder interview with a manager at a community organization
+- Expert review and cognitive walkthrough of version 1
+- Proto-personas and a journey map of the hardest moment: a seizure at daycare
+- Feature priorities, information architecture and user flow
+- Paper sketches, wireframes and key design decisions
+- Usability test plan
 
+## Status
+Version 1 is a coded prototype with sample data. Version 2 is in design, and usability testing comes next.
 
-\## Overview
+## Privacy note
+All screens, demos and tests use fictional data only. NurKin is a care-coordination tool, not a medical or emergency service.
 
-
-
-\- \*\*Role:\*\* Product Designer (UX/UI)
-
-\- \*\*Duration:\*\* 6 weeks
-
-\- \*\*Tools:\*\* Figma, pen \& paper, Miro
-
-\- \*\*Deliverables:\*\* Research, personas, user flows, wireframes, prototypes, final case study
-
-
-
-\## Links
-
-
-
-\- \[View the PDF Case Study](./Health-Wellness\_Case\_Study\_Mahsa\_Khakpour.pdf)
-
-\- \[Live Product Demo](https://health-wellness-psi.vercel.app)
-
-\- \[Code Repository](https://github.com/mahsakhakpour/health-wellness)
-
-\- \[Portfolio Page](https://www.mahsa.website/projects/health-wellness)
-
-
-
-\## What's Included
-
-
-
-\- Research \& user interviews
-
-\- User personas and journey maps
-
-\- Information architecture and user flows
-
-\- Wireframes and iterative design
-
-\- Final prototype and key design decisions
-
-\- Usability and accessibility considerations
-
-
-
-\## License \& Copyright
-
-
-
+## Copyright and usage
 © 2026 Mahsa Khakpour. All rights reserved.
 
+This repository, including the case study PDF, designs, wireframes, text, images, code and the NurKin name, is shared for portfolio viewing only. No licence is granted. You may not copy, reproduce, modify, distribute, publish, or use any part of this work, in whole or in part, for any purpose, without prior written permission from Mahsa Khakpour.
 
-
-This work is shared for \*\*portfolio and educational purposes only\*\* under the 
-
-\[Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/).
-
-
-
-You may view and share this work, but you may not:
-
-\- Use it for commercial purposes
-
-\- Modify or adapt it
-
-\- Claim it as your own
-
-
-
-For permission requests, contact: mahsa54@gmail.com
-
+For permission requests, contact me through https://mahsa.website.
